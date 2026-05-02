@@ -71,4 +71,4 @@ For plugin development information, refer to: [Acode Plugin Documentation](https
    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Acode-Foundation/Acode&type=Date" />
    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Acode-Foundation/Acode&type=Date" />
  </picture>
-</a>
+</a> 
